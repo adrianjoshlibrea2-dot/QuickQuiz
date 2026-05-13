@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "284943566871",
+    "project_id": "quickz-c9c7d",
+    "storage_bucket": "quickz-c9c7d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:284943566871:android:d3ff1664b37659a2da7452",
+        "android_client_info": {
+          "package_name": "com.example.quickz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgST0GcQxxzGem4wQUNsLoIOSiAT3t8K4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

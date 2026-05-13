@@ -1,0 +1,33 @@
+name: flipquiz
+description: A real-time multiplayer flashcard quiz app using Flutter and Firebase.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.6.0
+  firebase_auth: ^6.3.0
+  cloud_firestore: ^6.2.0
+  cupertino_icons: ^1.0.9
+  confetti: ^0.8.0
+  file_picker: ^11.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: "^0.14.4"
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "lib/assets/icon/QuickZ.jpg"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
